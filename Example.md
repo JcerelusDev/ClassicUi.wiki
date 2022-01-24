@@ -59,8 +59,7 @@ and card is to add 3d effect
 <h4 class="text">Page Big Title learn more</h4>
 </div>
 <div class="flex flex-2 flex-3 card">
-<!--<h4 class="flex-title">CSSUI test</h4>
---><p>I am a paragraph and i think
+<p>I am a paragraph and i think
 that i am a responsive <br> system made using CSSUI,
 it is an amazing system</p>
 </div>
@@ -68,9 +67,7 @@ it is an amazing system</p>
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think that i am a responsive 
 <br> system made using CSSUI,
-it is an amazing system.<br>
-<!--<button class="btn btn-primary">Test</button>
---></p>
+it is an amazing system.</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
@@ -109,7 +106,7 @@ that i am a responsive <br> system made using CSSUI,
 it is an amazing system</p>
 </div>
 
-<!-- the system slideshow can handle 3 differents slider 
+<!-- the system slideshow can handle 3 differents sliders 
 
 ( slider3 for 3 images)
 ( slider5 for 5 images)
