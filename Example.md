@@ -1,4 +1,4 @@
-# How to ClassicUi css ?
+# How to use ClassicUi css ?
 
 ``` html
 <!DOCTYPE html>
