@@ -9,7 +9,13 @@
 <link rel="styleSheet" href="cssui.css">
 </head>
 <body>
-<header class="header header-secondary">JcerelusDev</header><br>
+
+<!-- header has many different background (primary ,secondary,success , warning , danger) 
+Thesame can apply to navbar and button
+-->
+
+<header class="header header-secondary">JcerelusDev</header>
+
 <nav class="navb navb-secondary">
 <a class="bars" href="#" data-menu="bars">&equiv;</a>
 <a href="#">Home</a>
@@ -21,8 +27,6 @@
 <a href="#">Contact</a>
 <a href="#">About_us</a>
 </nav>
-
-
 
 <div class="sidebar sidebar-secondary">
  <a class="cross" href="#">&times;</a>
@@ -36,7 +40,19 @@
 <a href="#">About_us</a>
 </div>
 
+<!--
+Those flex class below are for layout.
 
+flex is standard 
+for larger screen = 4 columns.
+for mobile screen = 1 columns.
+
+flex-3 is  for larger screen only = 3 columns.
+
+flex-2 is for mobile device = 2 columns
+
+and card is to add 3d effect
+-->
 
 <div class="container">
 <div class="flex page-title">
@@ -93,17 +109,21 @@ that i am a responsive <br> system made using CSSUI,
 it is an amazing system</p>
 </div>
 
+<!-- the system slideshow can handle 3 differents slider 
+
+( slider3 for 3 images)
+( slider5 for 5 images)
+( slider6 for 6 images)
+-->
+
 <div class="flex flex-2 ">
 <div class="carousel">
-<p class="carousel-items slider6 it1">I am  carousel 1</p>
-<p class="carousel-items slider6 it2">I am  carousel 2</p>
-<p class="carousel-items slider6 it3">I am  carousel 3</p>
-<p class="carousel-items slider6 it4">I am  carousel 4</p>
-<p class="carousel-items slider6 it5">I am  carousel 5</p>
-<p class="carousel-items slider6 it6">I am  carousel 6</p>
-
-
-
+<p class="carousel-items slider6 ">I am  carousel 1</p>
+<p class="carousel-items slider6 ">I am  carousel 2</p>
+<p class="carousel-items slider6 ">I am  carousel 3</p>
+<p class="carousel-items slider6 ">I am  carousel 4</p>
+<p class="carousel-items slider6 ">I am  carousel 5</p>
+<p class="carousel-items slider6 ">I am  carousel 6</p>
 </div>
 
 
