@@ -11,7 +11,7 @@
 <body>
 
 <!-- header has many different background (primary ,secondary,success , warning , danger) 
-Thesame can apply to navbar and button
+The same can apply to navbar, footer and button
 -->
 
 <header class="header header-secondary">JcerelusDev</header>
@@ -141,6 +141,10 @@ it is an amazing system</p>
 <div class="flex">
 <button class="btn btn-danger">Test3</button>
 </div>
+
+<!--
+footer , footer-text , privacy , faq and copywrite are the system class meaning they must be used.
+-->
 
 <footer class="footer footer-secondary">
 <p class="privacy"><a class="privacy" href="#">Our privacy Policy.</a></p>
