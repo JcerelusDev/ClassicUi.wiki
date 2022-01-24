@@ -29,7 +29,7 @@ The same can be applied to navbar, footer and button
 </nav>
 
 <div class="sidebar sidebar-secondary">
- <a class="cross" href="#">&times;</a>
+<a class="cross" href="#">&times;</a>
 <a href="#">Home</a>
 <a href="#">Services</a>
 <a href="#">Dashboard</a>
@@ -43,13 +43,13 @@ The same can be applied to navbar, footer and button
 <!--
 Those flex class below are for layout.
 
-flex is standard 
+flex is the standard 
 for larger screen = 4 columns.
-for mobile screen = 1 columns.
+for mobile devices = 1 column.
 
 flex-3 is  for larger screen only = 3 columns.
 
-flex-2 is for mobile device = 2 columns
+flex-2 is for mobile device only = 2 columns
 
 and card is to add 3d effect
 -->
