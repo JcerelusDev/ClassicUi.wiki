@@ -122,9 +122,6 @@ it is an amazing system</p>
 <p class="carousel-items slider6 ">I am  carousel 5</p>
 <p class="carousel-items slider6 ">I am  carousel 6</p>
 </div>
-
-
-
 </div>
 
 
