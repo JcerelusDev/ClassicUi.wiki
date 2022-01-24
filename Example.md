@@ -60,49 +60,49 @@ and card is to add 3d effect
 </div>
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think that i am a responsive 
-<br> system made using CSSUI,
+<br> system made using ClassicUI,
 it is an amazing system.</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2 flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2  flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using CSSUI,
+that i am a responsive <br> system made using ClassicUI,
 it is an amazing system</p>
 </div>
 
