@@ -11,7 +11,7 @@
 <body>
 
 <!-- header has many different background (primary ,secondary,success , warning , danger) 
-The same can apply to navbar, footer and button
+The same can be applied to navbar, footer and button
 -->
 
 <header class="header header-secondary">JcerelusDev</header>
