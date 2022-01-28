@@ -7,13 +7,26 @@
 <title>MyCssLibrary</title>
  <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1.1">
 <link rel="styleSheet" href="cssui.css">
+<style type="text/css">
+
+.main-title{
+ text-align:center;
+ margin-top: 80px;
+ font-family: monospace;
+ font-size: 20px;
+}
+.caroussel-custom{
+ background: rgba(0,0,0,0.2);
+}
+
+</style>
 </head>
 <body>
 
 <!-- header has many different background (primary ,secondary,success , warning , danger) 
 The same can be applied to navbar, footer and button
 
-You can choose to not add header tag you willbe provided a default one
+You can choose to not add header tag you will be provided a default one
 -->
 
 <header class="header header-secondary">Jcerelusdev</header>
