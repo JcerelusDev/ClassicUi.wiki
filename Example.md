@@ -12,10 +12,11 @@
 
 <!-- header has many different background (primary ,secondary,success , warning , danger) 
 The same can be applied to navbar, footer and button
+
+You can choose to not add header tag you willbe provided a default one
 -->
 
-<header class="header header-secondary">JcerelusDev</header>
-
+<header class="header header-secondary">Jcerelusdev</header>
 <nav class="navb navb-secondary">
 <a class="bars" href="#" data-menu="bars">&equiv;</a>
 <a href="#">Home</a>
@@ -29,7 +30,7 @@ The same can be applied to navbar, footer and button
 </nav>
 
 <div class="sidebar sidebar-secondary">
-<a class="cross" href="#">&times;</a>
+ <a class="cross" href="#">&times;</a>
 <a href="#">Home</a>
 <a href="#">Services</a>
 <a href="#">Dashboard</a>
@@ -39,6 +40,7 @@ The same can be applied to navbar, footer and button
 <a href="#">Contact</a>
 <a href="#">About_us</a>
 </div>
+
 
 <!--
 Those flex class below are for layout.
@@ -54,87 +56,115 @@ flex-2 is for mobile device only = 2 columns
 and card is to add 3d effect
 -->
 
+<h4 class="main-title">We Learn Together .</h4>
 <div class="container">
-<div class="flex page-title">
-<h4 class="text">Page Big Title learn more</h4>
-</div>
+
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br>  made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-primary">Primary</button>
 </div>
 
 <div class="flex flex-2 flex-3 card">
-<p>I am a paragraph and i think that i am a responsive 
-<br> system made using ClassicUI,
+<p>I am a paragraph and i think that i am  responsive 
+<br>  made using ClassicUI,
 it is an amazing system.</p>
+<button class="btn btn-warning">Warning</button>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br>  made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-success">Success</button>
 </div>
 
 <div class="flex flex-2 flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br>  made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-secondary">Secondary</button>
 </div>
 
 <div class="flex flex-2 flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br> made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-danger">Danger</button>
 </div>
 
 <div class="flex flex-2  flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br> made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-secondary">Secondary</button>
 </div>
 
-<div class="flex flex-2 flex-3 card">
+
+<div class="flex flex-2  flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
+that i am  responsive <br> made using ClassicUI,
 it is an amazing system</p>
+<button class="btn btn-success">Success</button>
 </div>
 
-<div class="flex flex-2 flex-3 card">
+
+<div class="flex flex-2  flex-3 card">
 <p>I am a paragraph and i think
-that i am a responsive <br> system made using ClassicUI,
-it is an amazing system</p>
+that i am  responsive <br> made using ClassicUI,
+it is an amazing system
+<button class="btn btn-warning">Warning</button>
 </div>
 
-<!-- the system slideshow can handle 3 differents sliders 
+<div class="flex flex-2  flex-3 card">
+<p>I am a paragraph and i think
+that i am  responsive <br> made using ClassicUI,
+it is an amazing system</p>
+<button class="btn btn-danger">Danger</button>
+</div>
 
-( slider3 for 3 images)
-( slider5 for 5 images)
-( slider6 for 6 images)
+
+
+<!--caroussel example
+
+slider3 for 3 images
+slider5 for 5 images
+slider6 for 6 images
+
 -->
 
-<div class="flex flex-2 ">
-<div class="carousel">
-<p class="carousel-items slider6 ">I am  carousel 1</p>
-<p class="carousel-items slider6 ">I am  carousel 2</p>
-<p class="carousel-items slider6 ">I am  carousel 3</p>
-<p class="carousel-items slider6 ">I am  carousel 4</p>
-<p class="carousel-items slider6 ">I am  carousel 5</p>
-<p class="carousel-items slider6 ">I am  carousel 6</p>
-</div>
+<div class="caroussel card">
+<span class="caroussel-items slider6 caroussel-custom  ">I am  caroussel 1</span>
+<span class="caroussel-items slider6 caroussel-custom ">I am  caroussel 2</span>
+<span class="caroussel-items slider6 caroussel-custom ">I am  caroussel 3</span>
+<span class="caroussel-items slider6 caroussel-custom ">I am  caroussel 4</span>
+<span class="caroussel-items slider6 caroussel-custom ">I am  caroussel 5</span>
+<span class="caroussel-items slider6 caroussel-custom ">I am  caroussel 6</span>
 </div>
 
 
 
-<div class="flex">
-<button class="btn btn-success">Sucess</button>
+
+
+<!-- form example -->
+
+<div class=" flex form form-secondary">
+<form>
+<legend>Registration Form</legend>
+<input type="text" placeholder="firstname">
+<input type="text" placeholder="lastname">
+<input type="mail" placeholder="email">
+<input type="password" placeholder="password">
+<br>
+<button class="btn">Submit</button>
+</form>
 </div>
-<div class="flex">
-<button class="btn btn-warning">Test2</button>
-</div>
-<div class="flex">
-<button class="btn btn-danger">Test3</button>
-</div>
+
+
+
+
+
 
 <!--
 footer , footer-text , privacy , faq and copywrite are the system class meaning they must be used.
@@ -168,6 +198,15 @@ openSlide.style.width="120px"
 
 function CloseSlide(){
 openSlide.style.width="0px"
+}
+
+// use to close sidebar after clicking on a link
+
+openSlide.onclick=function(e){
+var target = Array.from(e.target.children)
+if(target){
+CloseSlide()
+}
 }
 
 
