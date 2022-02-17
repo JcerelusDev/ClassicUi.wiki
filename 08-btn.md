@@ -14,3 +14,8 @@ btn-success
 btn-warning
 
 btn-danger
+
+##### Example :
+```html
+<button class="btn btn-secondary">Secondary</button>
+```
