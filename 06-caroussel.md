@@ -7,6 +7,7 @@ You can use only three slider classes.
 slider3 for 3 images
 
 2) slider5
+
 slider5 for 5 images
 
 3) slider6
