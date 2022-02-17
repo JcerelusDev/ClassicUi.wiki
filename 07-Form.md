@@ -1,5 +1,21 @@
 ### The use of form class
 
+The form class is used to design your contact form or an other form you wish to design.
+
+you should use the flex class first 
+
+There are 6 form classes :
+form
+
+form-primary
+
+form-secondary
+
+form-success
+
+form-warning
+
+form-danger
 
 
 ##### Example
