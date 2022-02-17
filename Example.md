@@ -5,8 +5,8 @@
 <html>
 <head>
 <title>MyCssLibrary</title>
- <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1.1">
-<link rel="styleSheet" href="classicui.css">
+ <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1.0">
+<link rel="styleSheet" href="https://cdn.jsdelivr.net/gh/JcerelusDev/ClassicUi/Style/Css/classicui.min.css"/>
 <style type="text/css">
 
 .main-title{
