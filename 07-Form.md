@@ -5,6 +5,7 @@ The form class is used to design your contact form or an other form you wish to 
 you should use the flex class first 
 
 There are 6 form classes :
+
 form
 
 form-primary
