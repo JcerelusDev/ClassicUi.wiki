@@ -6,7 +6,7 @@ The table class is used only on table tag.
 <table class="table"></table>
 ```
 
-##### table-header
+### table-header
 They are used only on th tag.
 ```html
 <table class="table">
@@ -16,7 +16,7 @@ They are used only on th tag.
 </table>
 ```
 
-##### Different table header
+### Different table header
 
 1 table-header-primary
 
@@ -29,7 +29,7 @@ They are used only on th tag.
 5 table-header-danger
 
 
-##### table-data
+### table-data
 They are used only on td tag.
 ```html
 <table class="table">
@@ -47,7 +47,7 @@ They are used only on td tag.
 ```
 
 
-##### Different table data
+### Different table data
 
 1 table-data-primary
 
