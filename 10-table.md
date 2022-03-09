@@ -47,9 +47,16 @@ They are used only on td tag.
 ```
 
 
+##### Different table data
 
+1 table-data-primary
 
+2 table-data-secondary
 
+3 table-data-success
 
+4 table-data-warning
+
+5 table-data-danger
 
 
