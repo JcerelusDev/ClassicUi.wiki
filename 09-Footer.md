@@ -1,5 +1,5 @@
 ### The use of footer class
-The footer class is used to design the footer of website.
+The footer class is used to design the footer of the website.
 
 There are 6 footer class :
 
