@@ -1,8 +1,12 @@
 ### The use of navb class
 The navb class is used to design the navigation part of a website.
 
-There are 6 header class :
+There are 8 header class :
 navb
+
+navb-light
+
+navb-dark
 
 navb-primary
 
