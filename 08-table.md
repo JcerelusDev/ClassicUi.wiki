@@ -28,6 +28,10 @@ They are used only on th tag.
 
 5 table-header-danger
 
+6 table-header-light
+
+7 table-header-dark
+
 
 ### table-data
 They are used only on td tag.
