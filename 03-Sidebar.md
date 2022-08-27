@@ -1,9 +1,13 @@
 ### The use of sidebar class
 The sidebar class is used to design the sidebar menu for your responsive navigation bar website.
 
-There are 6 header class :
+There are 8 header class :
 
 sidebar
+
+sidebar-light
+
+sidebar-dark
 
 sidebar-primary
 
